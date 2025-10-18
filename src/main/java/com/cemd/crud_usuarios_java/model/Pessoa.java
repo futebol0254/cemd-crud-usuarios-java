@@ -37,7 +37,7 @@ public class Pessoa {
         this.nome = nome;
         this.sobrenome = sobrenome;
         this.dataNascimento = dataNasc;
-        this.telefone = "telefone";
+        this.telefone = telefone;
         this.sexo = sexo;
         this.endereco = endereco;
     }
@@ -72,7 +72,7 @@ public class Pessoa {
     }
 
     public void setTelefone(String telefone) {
-        this.telefone = "telefone";
+        this.telefone = telefone;
     }
 
     public char getSexo() {
@@ -90,4 +90,5 @@ public class Pessoa {
     public void setEndereco(String endereco) {
         this.endereco = endereco;
     }
+
 }

@@ -14,18 +14,20 @@ public class DatabaseService {
     private static final String PASSWORD = dotenv.get("DB_PASSWORD");
 
     public static Connection getConnection() throws SQLException {
-        if (URL == null || USER == null || PASSWORD == null){
+        if(URL == null || USER == null || PASSWORD == null){
             throw new SQLException("Credênciais não foram encontradas no .env");
         }
         return DriverManager.getConnection(URL,USER,PASSWORD);
     }
 
     public static boolean testarConexao(){
-        try (Connection conn = getConnection()){
+        try(Connection conn = getConnection()){
+            System.out.println("Conexão: online.");
             return conn != null;
         }catch (SQLException e){
             return false;
         }
     }
+
 
 }
